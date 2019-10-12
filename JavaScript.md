@@ -14,10 +14,8 @@ JS almost always would be at the bottom of the body in the html file, but we don
     </body>
 </html>
 ```
-
-### Variables
-
 ***
+### Variables
 
 let and const
 
@@ -29,9 +27,8 @@ let score;
 score = 5;
 console.log(score); // will show it in the browser console
 ```
-### Data types
-
 ***
+### Data types
 
 String, Number, Boolean, null, undefined
 ```
@@ -47,9 +44,9 @@ console.log(typeof name);
 
 const hello = `My name is ${name} and I am ${age}` //Concatenation
 ```
+***
 ### Methods
 
-***
 
 ```
 const s = 'Hello World';
@@ -57,9 +54,9 @@ const s = 'Hello World';
 console.log(s.length); // will show you the length of the string
 console.log(s.substring(0,5).toUpperCase()); // note that you can chain them to each other like this
 ```
+***
 ### Arrays
 
-***
 
 Variables that hold multiple values
 ```
@@ -69,9 +66,9 @@ fruits.push('mangos'); // will add to the end
 fruits.unshift('strawberries'); // will add to the beginning
 console.log(fruits);
 ```
+***
 ### Objects
 
-***
 
 ```
 const person = {
@@ -87,9 +84,9 @@ const person = {
 
 console.log(person.firstName, person.hobbies[1]);
 ```
+***
 ### JSON
 
-***
 
 Data format used to exchange data between client and server
 ```
@@ -120,9 +117,9 @@ for(let t of todos) {
     console.log(t);
 }
 ```
+***
 ### Loops
 
-***
 
 for and while
 ```
@@ -138,9 +135,9 @@ while(i < 0){
     i++;
 }
 ```
+***
 ### Complex loops
 
-***
 
 forEach, map, filter
 ```
@@ -151,9 +148,9 @@ const todoCompleted = todos.filter(function(todo){
 
 console.log(todoCompleted); // will filter only true values of the array
 ```
+***
 ### Conditions
 
-***
 
 ```
 const x = 20;
@@ -169,9 +166,9 @@ const color = x > 10 ? 'red' : 'blue';
 // Condition --> if it's true --> if it's not true
 console.log(color);
 ```
+***
 ### switch
 
-***
 
 ```
 const color = 'green';
@@ -188,9 +185,9 @@ switch(color) {
         break;
 }
 ```
+***
 ### Functions
 
-***
 
 ```
 function addNums(num1 = 1, num2 = 1){
@@ -203,9 +200,9 @@ console.log(addNums(5,5));
 const addNums = (num1, num2) => num1 + num2;
 console.log(addNums(5,5)); 
 ```
+***
 ### OOP
 
-***
 
 ```
 // Constructor function
@@ -221,9 +218,9 @@ const person2 = new Person(yigrette, jamalungma, 05-10-1975);
 
 console.log(person2.lastname);
 ```
+***
 ### Class
 
-***
 
 Same as function but prettier
 ```
@@ -253,9 +250,9 @@ const person2 = new Person(yigrette, jamalungma, 05-10-1975);
 console.log(person2.getFullName());
 console.log(person1);
 ```
+***
 ### querySelector
 
-***
 
 Use it to change code of your HTML from JavaScript
 ```
