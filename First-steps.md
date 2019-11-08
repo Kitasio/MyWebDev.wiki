@@ -23,3 +23,17 @@ h4{
 }
 ```
 
+3. ### At the end of your style file you can add configuration boxes that tell how to behave in different screen resolutions, here's example for medium screen:
+```
+/* ==============SCREEN=============== */
+
+@media only screen and (max-width: 991px) {
+	.navbar .nav-item {
+		padding: 0 0;
+		font-size: 14px;
+	}
+	header p {
+		margin-top: 200px;
+	}
+}
+```
