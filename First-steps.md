@@ -42,12 +42,12 @@ h4{
 ```
 @media only screen and (max-width:400px){
     .burger-nav {
-    display:block;
-    height:40px;
-    width:100%;
-    background:url(images/burger.png) no-repeat 98% center;
-    background-color:#404040;
-    cursor:pointer;
+        display:block;
+        height:40px;
+        width:100%;
+        background:url(images/burger.png) no-repeat 98% center;
+        background-color:#404040;
+        cursor:pointer;
     }
 }
 ```
