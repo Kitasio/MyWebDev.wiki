@@ -37,3 +37,11 @@ h4{
 	}
 }
 ```
+
+4. ### Making a responsive navbar burger
+```
+@media only screen and (max-width:400px){
+    .burger-nav {
+}
+}
+```
