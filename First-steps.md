@@ -39,15 +39,4 @@ h4{
 ```
 
 4. ### Making a responsive navbar burger
-```
-@media only screen and (max-width:400px){
-    .burger-nav {
-        display:block;
-        height:40px;
-        width:100%;
-        background:url(images/burger.png) no-repeat 98% center;
-        background-color:#404040;
-        cursor:pointer;
-    }
-}
-```
+https://www.w3schools.com/howto/howto_js_topnav_responsive.asp
