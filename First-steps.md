@@ -128,3 +128,152 @@ https://www.w3schools.com/howto/howto_js_topnav_responsive.asp
 </body>
 </html>
 ```
+
+## NAVBAR
+
+### HTML
+```
+<!-- navbar -->
+    <nav>
+      <img src="img/logo.svg" alt="" />
+      <input class="search" type="text" />
+      <ul class="nav-links">
+        <li><a href="#">Главная</a></li>
+        <li><a href="#">Услуги</a></li>
+        <li><a href="#">О клинике</a></li>
+        <li><a href="#">Специалсты</a></li>
+        <li><a href="#">Контакты</a></li>
+      </ul>
+      <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </nav>
+```
+
+### CSS
+```
+nav {
+  min-height: 10vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+nav img {
+  margin-right: 10vw;
+  width: 5rem;
+}
+.search {
+  width: 50%;
+}
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  width: 60%;
+}
+.nav-links li {
+  list-style: none;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: #888;
+}
+
+/* BURGER */
+.burger {
+  display: none;
+}
+.burger div {
+  width: 25px;
+  height: 3px;
+  background-color: #888;
+  margin: 5px;
+  transition: all 0.3s ease;
+}
+```
+Now the media 
+```
+@media screen and (max-width: 770px) {
+  /* NAVBAR */
+  .body {
+    overflow-x: hidden;
+  }
+
+  .nav-links {
+    position: absolute;
+    right: 0px;
+    height: 90vh;
+    top: 10vh;
+    background-color: white;
+    box-shadow: 0 0 3px #888;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateX(100%);
+    transition: transform 0.5s ease-in;
+  }
+  .nav-links li {
+    opacity: 0;
+  }
+  .burger {
+    display: block;
+    cursor: pointer;
+  }
+
+  nav img {
+    width: 3rem;
+  }
+
+```
+### burger and slide animation
+.nav-active {
+  transform: translate(o%);
+}
+@keyframes navLinkFade {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.toggle .line1 {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+.toggle .line2 {
+  opacity: 0;
+}
+.toggle .line3 {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+### JS
+```
+const navSlide = () => {
+  const burger = document.querySelector(".burger");
+  const nav = document.querySelector(".nav-links");
+  const navLinks = document.querySelectorAll(".nav-links li");
+  //Toggle nav
+  burger.addEventListener("click", () => {
+    nav.classList.toggle("nav-active");
+
+    //Animate Links
+    navLinks.forEach((link, index) => {
+      if (link.style.animation) {
+        link.style.animation = "";
+      } else {
+        link.style.animation = `navLinkFade 0.5s ease forwards ${index / 7 +
+          0.5}s`;
+      }
+    });
+    // Burger Animation
+    burger.classList.toggle("toggle");
+  });
+};
+
+navSlide();
+```
