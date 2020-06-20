@@ -55,3 +55,8 @@ example of url_for usage:
 ```
 <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='main.css') }}"
 ```
+---
+
+# Forms
+`pip install flask-wtf`
+`pip install email-validator`
