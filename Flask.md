@@ -37,6 +37,13 @@ Create `layout.html`, here repeated code will be stored
 </body>
 </html>
 ```
+### about.html
+```
+{% extends "layout.html" %}
+{% block content %}
+    <h1>bla bla text</h1>
+{% endblock content %}
+```
 
 # Static
 
