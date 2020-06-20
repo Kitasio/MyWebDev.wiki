@@ -38,3 +38,13 @@ Create `layout.html`, here repeated code will be stored
 </html>
 ```
 
+# Static
+
+Make a static folder for all the images, css, js files etc
+
+Import `url_for`
+
+example of url_for usage:
+```
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='main.css') }}"
+```
