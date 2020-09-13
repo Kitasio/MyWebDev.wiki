@@ -29,7 +29,8 @@ Put this inside:
 ```
 6. Go to package.json and create a script there:
 ```
-"build": "postcss src/tailwind.css -o ../myapp/static/css/tailwind.css"
+"build": "postcss src/tailwind.css -o ../myapp/static/css/tailwind.css",
+"watch": "postcss src/tailwind.css -o ../myapp/static/css/tailwind.css --watch",
 ```
 7. `npm run build`
 8. In tailwind.config.js
