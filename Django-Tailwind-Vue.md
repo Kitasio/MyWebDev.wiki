@@ -44,7 +44,7 @@ set enable to `true` when finished and do the final `npm run build` to clean the
 
 
 ## Custom styles
-Go to `src/tailwind.css` and add your custom styles between @tailwind components; and @tailwind utilities;
+Go to `src/tailwind.css` and mix properties to have a reusable components between @tailwind components; and @tailwind utilities;
 
 You can use the `@apply` like this:
 ```
@@ -55,5 +55,18 @@ You can use the `@apply` like this:
   @apply bg-indigo-400;
 }
 ```
+Or create brand new components inside `tailwind.config.js`
+
+Example:
+```
+theme: {
+   extend: {
+    colors: {
+      'brand-blue': '#199264',
+    },
+  },
+}
+```
+
 
 # Vue
