@@ -43,6 +43,17 @@ purge: {
 set enable to `true` when finished and do the final `npm run build` to clean the unused css
 
 
+## Custom styles
+Go to `src/tailwind.css` and add your custom styles between @tailwind components; and @tailwind utilities;
 
+You can use the `@apply` like this:
+```
+.btn {
+  @apply inline-block px-5 py-3 rounded-lg text-sm uppercase;
+}
+.btn:hover {
+  @apply bg-indigo-400;
+}
+```
 
 # Vue
